@@ -5,12 +5,14 @@ Implementasi algoritma optimal untuk menyelesaikan permasalahan **Largest Monoto
 Program berjalan secara otomatis menggunakan dataset studi kasus bawaan (tanpa input interaktif) untuk memfokuskan evaluasi pada kebenaran algoritma, rekonstruksi elemen, dan skalabilitas eksekusi.
 
 ---
-##Teori Graf Kelas M
+## Teori Graf Kelas M
 
 ### Kelompok 16
 ### Anggota : 
 Muhammad Hisyam Nurdy       5053251031
+
 Reifan Al-fattii Cahyadewa  5053251046
+
 Muhammad Hanif Nasrullah    5053251022
 
 
